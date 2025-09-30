@@ -1,6 +1,6 @@
 # VetCare+ (Capstone)
 
-Mono-repo: one branch (`main`) only.
+1. Mono-repo: one branch (`main`) only.
 - Backend: Node.js + Express + TypeScript + Prisma + PostgreSQL
 - Infra: Docker Compose (Postgres, pgAdmin, MailHog)
 - Frontend: React (Vite + TS + Tailwind) — handled by Shrirang
